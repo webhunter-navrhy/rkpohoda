@@ -116,3 +116,7 @@ a { color: inherit; }
 .paticka{background:#0d1c2d;color:#e8e2d3;padding-block:var(--space-5)}
 .pat-grid{display:grid;gap:var(--space-4)}@media(min-width:48rem){.pat-grid{grid-template-columns:repeat(3,1fr)}}
 .paticka h2{font-size:var(--step-1);color:#fff;margin-bottom:.5rem}.paticka p{margin-top:.5rem;font-size:var(--step--1)}
+.sip,.odkaz-svetly{display:inline-flex;align-items:center;min-height:44px}
+.hora{height:clamp(11rem,30vw,22rem)}
+.hero-text{padding-bottom:clamp(11rem,26vw,18rem)}
+.lead+p{margin-top:1rem}
