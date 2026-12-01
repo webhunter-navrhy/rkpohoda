@@ -18,11 +18,11 @@
     <h2>{{ T('uvod-010') }}</h2>
     <div class="dve">
       <a class="dlazdice dl-dum" href="{{ url('nemovitosti') }}">
-        <svg viewBox="0 0 120 90" aria-hidden="true"><path d="M8 84h104" stroke="#e9a43a" stroke-width="3"/><path d="M20 84V44l40-30 40 30v40z" fill="#fff" opacity=".12"/><path d="M14 46 60 10l46 36" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"/><rect x="48" y="56" width="24" height="28" fill="#e9a43a"/><rect x="28" y="54" width="14" height="12" fill="#fff" opacity=".7"/><rect x="78" y="54" width="14" height="12" fill="#fff" opacity=".7"/></svg>
+        <svg class="dl-ilu" viewBox="0 0 400 150" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 150V96c60-22 110-10 170-26s120-10 230 8v72z" fill="#2b4a6b"/><path d="M0 150V120c80-14 150-4 220-14s120-4 180 6v38z" fill="#1d3a58"/><g fill="#0b1a2b"><path d="M20 150v-40h50v40zM20 110l25-22 25 22zM84 150v-54h40v54zM84 96l20-20 20 20zM300 150v-44h56v44zM300 106l28-24 28 24z"/></g><g fill="#e9a43a"><rect x="30" y="122" width="10" height="12"/><rect x="94" y="110" width="9" height="11"/><rect x="312" y="118" width="10" height="12"/><rect x="336" y="118" width="10" height="12"/></g><path d="M214 40h5l2 46h-9z" fill="#0b1a2b"/><path d="M208 90c0-7 4-14 8-14s8 7 8 14l5 18h-26z" fill="#0b1a2b"/></svg>
         <h3>{{ T('uvod-011') }}</h3><p>{{ T('uvod-012') }}</p><span class="sip-t">{{ T('menu-001') }} →</span>
       </a>
       <a class="dlazdice dl-auto" href="{{ url('financni-sluzby') }}">
-        <svg viewBox="0 0 120 90" aria-hidden="true"><path d="M8 78h104" stroke="#14283f" stroke-width="3"/><path d="M14 64c0-8 4-12 12-14l14-16c4-4 8-6 14-6h22c6 0 10 2 14 6l12 14c8 2 12 6 12 16v6H14z" fill="#14283f"/><path d="M44 36h18v14H34zM68 36h8l12 14H68z" fill="#f7f2e8"/><circle cx="34" cy="68" r="9" fill="#d98a1f" stroke="#f7f2e8" stroke-width="3"/><circle cx="88" cy="68" r="9" fill="#d98a1f" stroke="#f7f2e8" stroke-width="3"/></svg>
+        <svg class="dl-ilu" viewBox="0 0 400 150" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 150V92c70-26 130-8 200-22s130-8 200 8v72z" fill="#e3c27d"/><path d="M0 150V126c90-18 180-4 260-12s100-4 140 4v32z" fill="#14283f"/><path d="M0 138h400" stroke="#f7f2e8" stroke-width="3" stroke-dasharray="18 14"/><g transform="translate(120 70)"><path d="M0 52c0-10 5-15 14-17l16-18c5-5 9-7 16-7h30c7 0 12 2 16 7l14 17c10 2 14 7 14 18v8H0z" fill="#d98a1f"/><path d="M36 28h22v18H22zM64 28h12l15 18H64z" fill="#f7f2e8"/><circle cx="26" cy="62" r="11" fill="#14283f" stroke="#f7f2e8" stroke-width="3"/><circle cx="98" cy="62" r="11" fill="#14283f" stroke="#f7f2e8" stroke-width="3"/></g></svg>
         <h3>{{ T('uvod-013') }}</h3><p>{{ T('uvod-014') }}</p><span class="sip-t">{{ T('menu-003') }} →</span>
       </a>
     </div>
@@ -30,8 +30,8 @@
 </section>
 <section class="sekce tmava-krem">
   <div class="wrap">
-    <h2>{{ T('uvod-030') }}</h2>
     {% if data.nemovitosti.polozky %}
+    <h2>{{ T('uvod-030') }}</h2>
     <ul role="list" class="nabidka">
       {% for n in data.nemovitosti.polozky[:3] %}<li class="inzerat">
         {% if n.foto %}{{ img(n.foto, n.nazev, sizes='(min-width: 48rem) 22rem, 100vw', cls='inz-foto', eager=false, slot=false) }}{% endif %}
@@ -40,6 +40,7 @@
     </ul>
     <p><a class="sip" href="{{ url('nemovitosti') }}">{{ T('uvod-031') }} →</a></p>
     {% else %}
+    <h2>Jak prodáme Vaši nemovitost</h2>
     <p class="lead">{{ T('uvod-032') }}</p>
     <ol class="postup" role="list">
       <li><h3>Napíšete o nemovitosti</h3><p>Stačí pár vět: co a kde chcete prodat.</p></li>
@@ -51,10 +52,11 @@
   </div>
 </section>
 <section class="sekce">
-  <div class="wrap uzky">
-    <h2>{{ T('uvod-020') }}</h2>
+  <div class="wrap dva-sl duvera">
+    <div><h2>{{ T('uvod-020') }}</h2>
     <p class="lead">{{ T('uvod-021') }}</p>
-    <p><a class="sip" href="{{ site.sameas[0] }}" rel="noopener" target="_blank">{{ T('uvod-022') }} →</a></p>
+    <p><a class="sip" href="{{ site.sameas[0] }}" rel="noopener" target="_blank">{{ T('uvod-022') }} →</a></p></div>
+    <aside class="medailon"><span class="monogram" aria-hidden="true">JH</span><div><h3>PaedDr. Jaroslav Halík</h3><p>Finanční poradenství, zprostředkování úvěrů a leasingů aut, realitní služby v Liberci.</p></div></aside>
   </div>
 </section>
 <section class="sekce zaver">
