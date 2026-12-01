@@ -76,7 +76,7 @@ a { color: inherit; }
 .hlavicka nav a:hover{color:var(--jantar)}
 .tlacitko,button[type=submit]{background:var(--jantar);color:#14283f;font-weight:700;text-decoration:none;border-radius:.4rem;border:0;transition:background .2s,transform .2s}
 .tlacitko:hover,button[type=submit]:hover{background:#efa23a;transform:translateY(-2px)}
-.hero{background:linear-gradient(#14283f,#1d3a58);color:#fff;position:relative;overflow:hidden}
+.hero{background:linear-gradient(#e6eef6 0%,#f3e6cc 78%,#f7d9a4 100%);color:#14283f;position:relative;overflow:hidden}
 .hero-text{padding-block:clamp(3rem,8vw,6.5rem) clamp(9rem,20vw,14rem);position:relative;z-index:1;max-width:var(--wrap)}
 .hero h1{max-width:18ch;font-size:var(--step-5)}
 .stitek{font-size:var(--step--1);letter-spacing:.14em;text-transform:uppercase;color:var(--jantar);font-weight:600;margin-bottom:.75rem}
@@ -117,6 +117,35 @@ a { color: inherit; }
 .pat-grid{display:grid;gap:var(--space-4)}@media(min-width:48rem){.pat-grid{grid-template-columns:repeat(3,1fr)}}
 .paticka h2{font-size:var(--step-1);color:#fff;margin-bottom:.5rem}.paticka p{margin-top:.5rem;font-size:var(--step--1)}
 .sip,.odkaz-svetly{display:inline-flex;align-items:center;min-height:44px}
-.hora{height:clamp(11rem,30vw,22rem)}
+.hora{height:clamp(12rem,32vw,24rem)}
 .hero-text{padding-bottom:clamp(11rem,26vw,18rem)}
 .lead+p{margin-top:1rem}
+
+.hero .lead{opacity:1;color:#2b3a4a}
+.hero .odkaz-svetly{color:#14283f;text-decoration:underline;text-underline-offset:.2em}
+.hero .stitek{color:var(--jantar-text)}
+.hero h1{color:#14283f}
+.hl-tel{background:var(--jantar);color:#14283f;font-weight:700;text-decoration:none;border-radius:.4rem;padding:.4rem 1rem;min-height:44px;display:inline-flex;align-items:center;margin-left:auto}
+.hl-cislo{display:none}
+.menu-btn{background:transparent;color:#fff;border:1px solid #ffffff66;border-radius:.4rem;min-height:44px;padding:0 .9rem;font:inherit;font-weight:600}
+.hlavicka .wrap{flex-wrap:nowrap;gap:.6rem}
+.hlavicka nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--navy);flex-direction:column;padding:.5rem var(--gutter) 1rem;border-top:1px solid #ffffff22}
+.hlavicka nav.open{display:flex}
+.hlavicka nav a{min-height:48px}
+@media(min-width:56rem){.menu-btn{display:none}.hlavicka nav{display:flex;position:static;flex-direction:row;padding:0;border:0;background:none;order:2}.hl-tel{order:3;margin-left:0}.hl-cislo{display:inline}.logo{margin-right:auto}}
+.dlazdice{display:grid;gap:.75rem;align-content:end;padding:var(--space-4);border-radius:.8rem;text-decoration:none;min-height:18rem;transition:transform .2s}
+.dlazdice:hover{transform:translateY(-3px)}
+.dlazdice svg{width:7.5rem;height:auto;margin-bottom:auto}
+.dlazdice p{max-width:36ch}
+.dl-dum{background:var(--navy);color:#fff}
+.dl-auto{background:#f1d9a8;color:#14283f}
+.sip-t{font-weight:700;text-decoration:underline;text-underline-offset:.25em;min-height:44px;display:inline-flex;align-items:center}
+.kroky{list-style:none;padding:0;display:grid;gap:var(--space-3);margin:var(--space-4) 0}
+@media(min-width:48rem){.kroky{grid-template-columns:repeat(3,1fr)}}
+.kroky li{border-top:3px solid var(--jantar);padding-top:var(--space-2)}
+.kroky b{font-family:var(--font-head);font-size:var(--step-3);font-weight:400;color:var(--jantar-text)}
+.zav-kontakt{margin-top:var(--space-3);font-size:var(--step-1)}
+.wrap.uzky{max-width:var(--wrap)}.uzky>*{max-width:46rem}
+.zaver .formular{max-width:none}.zaver .formular input,.zaver .formular textarea,.zaver .formular select{background:#fff;color:#1c2733;border-radius:.3rem}
+.zaver .formular label{color:#fff}.zaver .formular-stav{color:#f1d9a8}
+@media(min-width:48rem){.formular{grid-template-columns:1fr 1fr}.formular .cela,.formular button,.formular .formular-stav,.formular .souhlas{grid-column:1/-1}}

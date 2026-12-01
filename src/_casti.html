@@ -1,2 +1,10 @@
-{% macro hora() %}<svg class="hora" viewBox="0 0 1200 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 400V300l140-24 120 14 150-40 130 30 140-52 120 36 110-22V400z" fill="#1d3a58"/><path d="M520 400 780 190 860 150 905 70 950 150 1040 196 1200 330V400z" fill="#0b1a2b"/><path d="M898 70 l6-62 h6 l6 62 z" fill="#0b1a2b"/><path d="M886 78 q19 22 50 0 l-5 20 q-20 12 -40 0z" fill="#d98a1f"/><path d="M0 400v-52h120v-30h60v30h70v-40h80v40h110v-26h70v26H1200V400z" fill="#091521"/></svg>{% endmacro %}
+{% macro hora() %}<svg class="hora" viewBox="0 0 1200 420" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+<path d="M0 420V318c120-30 220-8 330-30s200-50 300-30 180 20 250-10 200 20 320 4V420z" fill="#c9d8e6"/>
+<path d="M440 420C560 300 700 250 790 200c40-22 70-30 110-30s70 8 110 30c90 50 150 110 190 190V420z" fill="#2b4a6b"/>
+<path d="M640 420C720 330 800 280 850 250c30-16 50-22 70-22s45 6 80 24c60 32 120 90 200 168V420z" fill="#1d3a58"/>
+<g fill="#14283f"><path d="M928 50h8l3 70h-14z"/><path d="M919 134c0-10 6-22 13-22s13 12 13 22l8 36h-42z"/><path d="M921 112l11-14 11 14z"/><path d="M931 8h2v44h-2z"/></g>
+<circle cx="932" cy="140" r="3.4" fill="#d98a1f"/>
+<g fill="#14283f"><path d="M0 420v-70h60l24-30 24 30h64v-14l34-24 34 24v14h70v-40l28-22 28 22v40h120l24-28 24 28h90v-20h60l20-24 20 24h110v-26l30-22 30 22v26h96l20-26 20 26h70V420z"/></g>
+<g fill="#e9a43a"><rect x="30" y="368" width="12" height="14" rx="1"/><rect x="190" y="372" width="12" height="14" rx="1"/><rect x="274" y="352" width="12" height="14" rx="1"/><rect x="520" y="372" width="12" height="14" rx="1"/><rect x="662" y="364" width="12" height="14" rx="1"/><rect x="842" y="360" width="12" height="14" rx="1"/><rect x="1010" y="372" width="12" height="14" rx="1"/></g>
+</svg>{% endmacro %}
 {% macro tlacitka(href, text) %}<a class="tlacitko" href="{{ href }}">{{ text }}</a>{% endmacro %}

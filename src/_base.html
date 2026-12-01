@@ -25,7 +25,9 @@
 <header class="hlavicka">
   <div class="wrap">
     <a href="{{ url('') }}" class="logo" aria-label="RK Pohoda – úvod"><svg class="znacka" viewBox="0 0 32 32" aria-hidden="true"><path d="M2 28 L11 17 L16 22 L23 8 L30 28 Z" fill="currentColor"/><circle cx="25" cy="7" r="3" fill="var(--jantar)"/></svg><span>RK <b>Pohoda</b></span></a>
-    <nav aria-label="Hlavní">
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="hlavni-menu">Menu</button>
+    <a class="hl-tel" href="tel:{{ site.kontakt.telefon|replace(' ', '') }}">Zavolat<span class="hl-cislo">&nbsp;{{ site.kontakt.telefon }}</span></a>
+    <nav id="hlavni-menu" aria-label="Hlavní">
       {% for n in site.nav %}<a href="{{ n.href if n.href.startswith(('#', 'http', 'tel:', 'mailto:')) else url(n.href) }}">{{ T('menu-00' ~ loop.index) }}</a> {% endfor %}
     </nav>
   </div>

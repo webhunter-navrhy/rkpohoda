@@ -1,5 +1,6 @@
 {% extends "_base.html" %}
 {% from "_casti.html" import hora %}
+{% from "_formular.html" import formular %}
 {% set titulek = TS('uvod-001') %}
 {% set popis = TS('uvod-002') %}
 {% block obsah %}
@@ -16,8 +17,14 @@
   <div class="wrap">
     <h2>{{ T('uvod-010') }}</h2>
     <div class="dve">
-      <article class="karta"><h3>{{ T('uvod-011') }}</h3><p>{{ T('uvod-012') }}</p><a class="sip" href="{{ url('nemovitosti') }}">{{ T('menu-001') }} →</a></article>
-      <article class="karta"><h3>{{ T('uvod-013') }}</h3><p>{{ T('uvod-014') }}</p><a class="sip" href="{{ url('financni-sluzby') }}">{{ T('menu-003') }} →</a></article>
+      <a class="dlazdice dl-dum" href="{{ url('nemovitosti') }}">
+        <svg viewBox="0 0 120 90" aria-hidden="true"><path d="M8 84h104" stroke="#e9a43a" stroke-width="3"/><path d="M20 84V44l40-30 40 30v40z" fill="#fff" opacity=".12"/><path d="M14 46 60 10l46 36" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"/><rect x="48" y="56" width="24" height="28" fill="#e9a43a"/><rect x="28" y="54" width="14" height="12" fill="#fff" opacity=".7"/><rect x="78" y="54" width="14" height="12" fill="#fff" opacity=".7"/></svg>
+        <h3>{{ T('uvod-011') }}</h3><p>{{ T('uvod-012') }}</p><span class="sip-t">{{ T('menu-001') }} →</span>
+      </a>
+      <a class="dlazdice dl-auto" href="{{ url('financni-sluzby') }}">
+        <svg viewBox="0 0 120 90" aria-hidden="true"><path d="M8 78h104" stroke="#14283f" stroke-width="3"/><path d="M14 64c0-8 4-12 12-14l14-16c4-4 8-6 14-6h22c6 0 10 2 14 6l12 14c8 2 12 6 12 16v6H14z" fill="#14283f"/><path d="M44 36h18v14H34zM68 36h8l12 14H68z" fill="#f7f2e8"/><circle cx="34" cy="68" r="9" fill="#d98a1f" stroke="#f7f2e8" stroke-width="3"/><circle cx="88" cy="68" r="9" fill="#d98a1f" stroke="#f7f2e8" stroke-width="3"/></svg>
+        <h3>{{ T('uvod-013') }}</h3><p>{{ T('uvod-014') }}</p><span class="sip-t">{{ T('menu-003') }} →</span>
+      </a>
     </div>
   </div>
 </section>
@@ -34,6 +41,11 @@
     <p><a class="sip" href="{{ url('nemovitosti') }}">{{ T('uvod-031') }} →</a></p>
     {% else %}
     <p class="lead">{{ T('uvod-032') }}</p>
+    <ol class="kroky" role="list">
+      <li><b>1</b><h3>Napíšete o nemovitosti</h3><p>Stačí pár vět: co a kde chcete prodat.</p></li>
+      <li><b>2</b><h3>Domluvíme postup</h3><p>Ozveme se Vám a probereme, jak na to.</p></li>
+      <li><b>3</b><h3>Nabídneme ji zde</h3><p>Nemovitost přehledně představíme na tomto webu.</p></li>
+    </ol>
     <p><a class="tlacitko" href="{{ url('prodej-nemovitosti') }}">{{ T('uvod-033') }}</a></p>
     {% endif %}
   </div>
@@ -46,9 +58,10 @@
   </div>
 </section>
 <section class="sekce zaver">
-  <div class="wrap uzky">
-    <h2>{{ T('uvod-040') }}</h2><p class="lead">{{ T('uvod-041') }}</p>
-    <p><a class="tlacitko" href="{{ url('kontakt') }}">{{ T('uvod-042') }}</a></p>
+  <div class="wrap dva-sl">
+    <div><h2>{{ T('uvod-040') }}</h2><p class="lead">{{ T('uvod-041') }}</p>
+    <p class="zav-kontakt"><a href="tel:{{ site.kontakt.telefon|replace(' ', '') }}">{{ site.kontakt.telefon }}</a><br><a href="mailto:{{ site.kontakt.email }}">{{ site.kontakt.email }}</a></p></div>
+    {{ formular('kontakt', 'Odeslat zprávu') }}
   </div>
 </section>
 {% endblock %}
