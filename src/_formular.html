@@ -1,0 +1,19 @@
+{# varianta: prodej | finance | kontakt  (typ pro worker: dopyt / kontakt) #}
+{% macro formular(v, tlacitko) %}
+<form class="formular" method="post" data-typ="{{ 'kontakt' if v == 'kontakt' else 'dopyt' }}" data-endpoint="{{ site.formular.endpoint }}" data-demo="{{ 1 if site.formular.demo or not site.formular.endpoint else 0 }}" data-v="{{ v }}">
+  {% if v == 'prodej' %}
+  <label>Co chcete prodat<select name="co" data-l="Co chce prodat"><option>Byt</option><option>Dům</option><option>Pozemek</option><option>Komerční prostor</option><option>Jiné</option></select></label>
+  <label>Lokalita<input name="lokalita" data-l="Lokalita nemovitosti" placeholder="obec, ulice"></label>
+  {% elif v == 'finance' %}
+  <label class="cela">Čeho se poptávka týká<select name="co" data-l="Zájem o"><option>Úvěr</option><option>Leasing auta</option><option>Financování koupě nemovitosti</option><option>Finanční poradenství</option><option>Jiné</option></select></label>
+  {% endif %}
+  <label>Jméno a příjmení *<input name="jmeno" data-l="Jméno a příjmení" autocomplete="name" required></label>
+  <label>E-mail *<input name="email" data-l="E-mail" type="email" autocomplete="email" required></label>
+  <label>Telefon<input name="telefon" data-l="Telefon" type="tel" autocomplete="tel"></label>
+  <label class="cela">Zpráva<textarea name="zprava" data-l="Zpráva" rows="5" placeholder="{{ 'Několik vět o nemovitosti: velikost, stav, představa o ceně…' if v == 'prodej' else ('Kolik potřebujete, na jak dlouho, k čemu…' if v == 'finance' else 'S čím Vám můžeme pomoct?') }}"></textarea></label>
+  <label class="cela souhlas"><input type="checkbox" name="souhlas" required> Souhlasím se zpracováním osobních údajů za účelem vyřízení poptávky. *</label>
+  <div class="past" aria-hidden="true"><label>Nevyplňovat <input name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+  <button type="submit" class="tlacitko">{{ tlacitko }}</button>
+  <p class="formular-stav" role="status" aria-live="polite"></p>
+</form>
+{% endmacro %}

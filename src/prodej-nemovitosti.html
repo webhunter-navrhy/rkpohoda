@@ -1,0 +1,12 @@
+{% extends "_base.html" %}
+{% from "_formular.html" import formular %}
+{% set titulek = TS('prod-001') %}
+{% set popis = TS('prod-002') %}
+{% set cesta = 'prodej-nemovitosti/' %}
+{% block obsah %}
+<section class="sekce hlavicka-str"><div class="wrap"><h1>{{ T('prod-003') }}</h1><p class="lead">{{ T('prod-004') }}</p></div></section>
+<section class="sekce" style="padding-top:0"><div class="wrap dva-sl">
+  <div><h2>{{ T('prod-005') }}</h2><ol class="kroky" role="list"><li>{{ T('prod-006') }}</li><li>{{ T('prod-007') }}</li><li>{{ T('prod-008') }}</li><li>{{ T('prod-009') }}</li></ol></div>
+  <div>{{ formular('prodej', TS('prod-010')) }}</div>
+</div></section>
+{% endblock %}

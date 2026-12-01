@@ -1,0 +1,460 @@
+{
+ "stranky": [
+  {
+   "id": "spolecne",
+   "nazev": "Menu a patička",
+   "skupiny": [
+    {
+     "nazev": "Menu",
+     "pole": [
+      {
+       "k": "menu-001",
+       "typ": "Položka menu",
+       "t": "Nemovitosti"
+      },
+      {
+       "k": "menu-002",
+       "typ": "Položka menu",
+       "t": "Prodat nemovitost"
+      },
+      {
+       "k": "menu-003",
+       "typ": "Položka menu",
+       "t": "Finance a leasing"
+      },
+      {
+       "k": "menu-004",
+       "typ": "Položka menu",
+       "t": "Kontakt"
+      }
+     ]
+    },
+    {
+     "nazev": "Patička",
+     "pole": [
+      {
+       "k": "pat-001",
+       "typ": "Nadpis v patičce",
+       "t": "Realitní kancelář Pohoda"
+      },
+      {
+       "k": "pat-002",
+       "typ": "Drobný text",
+       "t": "Zlatý člen Realitní komory ČR. Dubice 727/8, Liberec – Dolní Hanychov."
+      },
+      {
+       "k": "pat-003",
+       "typ": "Nadpis v patičce",
+       "t": "Finanční služby"
+      },
+      {
+       "k": "pat-004",
+       "typ": "Drobný text",
+       "t": "Zprostředkování úvěrů a leasingů aut, finanční poradenství."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "index",
+   "nazev": "Úvod",
+   "skupiny": [
+    {
+     "nazev": "Úvod – hlavní část",
+     "pole": [
+      {
+       "k": "uvod-001",
+       "typ": "Titulek v Googlu (záložka prohlížeče)",
+       "t": "RK Pohoda – realitní kancelář a finanční služby, Liberec"
+      },
+      {
+       "k": "uvod-002",
+       "typ": "Popis v Googlu",
+       "t": "Realitní kancelář a finanční poradenství v Liberci na jednom místě: prodej nemovitostí, úvěry a leasingy aut. Zlatý člen Realitní komory ČR."
+      },
+      {
+       "k": "uvod-003",
+       "typ": "Štítek nad nadpisem",
+       "t": "Liberec · Dolní Hanychov"
+      },
+      {
+       "k": "uvod-004",
+       "typ": "Hlavní nadpis",
+       "t": "Prodej nemovitosti a financování pod jednou střechou"
+      },
+      {
+       "k": "uvod-005",
+       "typ": "Text",
+       "t": "Realitní kancelář Pohoda a finanční služby PaedDr. Jaroslava Halíka. Pomůžeme Vám nemovitost prodat, sehnat peníze na koupi nebo vyřídit úvěr či leasing na auto."
+      },
+      {
+       "k": "uvod-006",
+       "typ": "Tlačítko",
+       "t": "Chci prodat nemovitost"
+      },
+      {
+       "k": "uvod-007",
+       "typ": "Odkaz",
+       "t": "Finance a leasing aut"
+      }
+     ]
+    },
+    {
+     "nazev": "Dvě služby",
+     "pole": [
+      {
+       "k": "uvod-010",
+       "typ": "Nadpis",
+       "t": "S čím Vám pomůžeme"
+      },
+      {
+       "k": "uvod-011",
+       "typ": "Podnadpis",
+       "t": "Realitní služby"
+      },
+      {
+       "k": "uvod-012",
+       "typ": "Text",
+       "t": "Zprostředkování prodeje nemovitostí. Nemovitost nabídneme na tomto webu a Vy ji můžete mít po ruce přehledně na jednom místě."
+      },
+      {
+       "k": "uvod-013",
+       "typ": "Podnadpis",
+       "t": "Úvěry a leasingy aut"
+      },
+      {
+       "k": "uvod-014",
+       "typ": "Text",
+       "t": "Zprostředkování úvěrů a leasingů aut i dalších financí. Zjistíme, co se Vám vyplatí, a vyřízení vezmeme na sebe."
+      }
+     ]
+    },
+    {
+     "nazev": "Důvěra",
+     "pole": [
+      {
+       "k": "uvod-020",
+       "typ": "Nadpis",
+       "t": "Důvěra, kterou si můžete ověřit"
+      },
+      {
+       "k": "uvod-021",
+       "typ": "Text",
+       "t": "Realitní kancelář Pohoda je zlatým členem Realitní komory ČR. Finanční služby poskytuje PaedDr. Jaroslav Halík, IČ 69287821, a společnost SAFETY PLUS s.r.o., IČ 25023667."
+      },
+      {
+       "k": "uvod-022",
+       "typ": "Odkaz",
+       "t": "Profil na Živé firmy"
+      }
+     ]
+    },
+    {
+     "nazev": "Nejnovější nabídka",
+     "pole": [
+      {
+       "k": "uvod-030",
+       "typ": "Nadpis",
+       "t": "Aktuální nabídka nemovitostí"
+      },
+      {
+       "k": "uvod-031",
+       "typ": "Odkaz",
+       "t": "Všechny nemovitosti"
+      },
+      {
+       "k": "uvod-032",
+       "typ": "Text",
+       "t": "Aktuální nabídku právě připravujeme. Máte nemovitost, kterou chcete prodat? Ozvěte se, nabídneme ji tady."
+      },
+      {
+       "k": "uvod-033",
+       "typ": "Tlačítko",
+       "t": "Nabídnout nemovitost"
+      }
+     ]
+    },
+    {
+     "nazev": "Závěr",
+     "pole": [
+      {
+       "k": "uvod-040",
+       "typ": "Nadpis",
+       "t": "Napište, s čím potřebujete pomoct"
+      },
+      {
+       "k": "uvod-041",
+       "typ": "Text",
+       "t": "Stačí pár vět. Ozveme se Vám a probereme další postup."
+      },
+      {
+       "k": "uvod-042",
+       "typ": "Tlačítko",
+       "t": "Napsat nám"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nemovitosti",
+   "nazev": "Nemovitosti",
+   "skupiny": [
+    {
+     "nazev": "Stránka",
+     "pole": [
+      {
+       "k": "nem-001",
+       "typ": "Titulek v Googlu (záložka prohlížeče)",
+       "t": "Nemovitosti na prodej – RK Pohoda, Liberec"
+      },
+      {
+       "k": "nem-002",
+       "typ": "Popis v Googlu",
+       "t": "Aktuální nabídka nemovitostí realitní kanceláře Pohoda v Liberci. Prodej a pronájem bytů, domů a pozemků."
+      },
+      {
+       "k": "nem-003",
+       "typ": "Hlavní nadpis",
+       "t": "Nemovitosti"
+      },
+      {
+       "k": "nem-004",
+       "typ": "Text",
+       "t": "Aktuální nabídka realitní kanceláře Pohoda."
+      },
+      {
+       "k": "nem-005",
+       "typ": "Nadpis",
+       "t": "Zatím tu žádná nemovitost není"
+      },
+      {
+       "k": "nem-006",
+       "typ": "Text",
+       "t": "Nabídku právě doplňujeme. Chcete prodat svou nemovitost? Napište nám a po dohodě ji tu zveřejníme."
+      },
+      {
+       "k": "nem-007",
+       "typ": "Tlačítko",
+       "t": "Chci prodat nemovitost"
+      },
+      {
+       "k": "nem-008",
+       "typ": "Tlačítko",
+       "t": "Mám zájem"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prodej",
+   "nazev": "Prodat nemovitost",
+   "skupiny": [
+    {
+     "nazev": "Stránka",
+     "pole": [
+      {
+       "k": "prod-001",
+       "typ": "Titulek v Googlu (záložka prohlížeče)",
+       "t": "Prodej nemovitosti Liberec – RK Pohoda"
+      },
+      {
+       "k": "prod-002",
+       "typ": "Popis v Googlu",
+       "t": "Chcete prodat byt, dům nebo pozemek v Liberci a okolí? Realitní kancelář Pohoda, zlatý člen Realitní komory ČR, Vám s prodejem pomůže."
+      },
+      {
+       "k": "prod-003",
+       "typ": "Hlavní nadpis",
+       "t": "Chcete prodat nemovitost?"
+      },
+      {
+       "k": "prod-004",
+       "typ": "Text",
+       "t": "Popište nám ji několika větami. Ozveme se Vám a domluvíme další postup: ocenění, prezentaci i samotný prodej."
+      },
+      {
+       "k": "prod-005",
+       "typ": "Nadpis",
+       "t": "Jak to probíhá"
+      },
+      {
+       "k": "prod-006",
+       "typ": "Položka seznamu",
+       "t": "Pošlete nám základní údaje o nemovitosti."
+      },
+      {
+       "k": "prod-007",
+       "typ": "Položka seznamu",
+       "t": "Ozveme se Vám a probereme cenu a podmínky."
+      },
+      {
+       "k": "prod-008",
+       "typ": "Položka seznamu",
+       "t": "Nemovitost zveřejníme na webu a zajistíme zájemce."
+      },
+      {
+       "k": "prod-009",
+       "typ": "Položka seznamu",
+       "t": "Postaráme se o dokumenty až po podpis smlouvy."
+      },
+      {
+       "k": "prod-010",
+       "typ": "Tlačítko",
+       "t": "Odeslat nemovitost k prodeji"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "nazev": "Finance a leasing",
+   "skupiny": [
+    {
+     "nazev": "Stránka",
+     "pole": [
+      {
+       "k": "fin-001",
+       "typ": "Titulek v Googlu (záložka prohlížeče)",
+       "t": "Úvěry a leasing aut Liberec – finanční služby"
+      },
+      {
+       "k": "fin-002",
+       "typ": "Popis v Googlu",
+       "t": "Zprostředkování úvěrů a leasingů aut a finanční poradenství v Liberci. PaedDr. Jaroslav Halík a SAFETY PLUS s.r.o."
+      },
+      {
+       "k": "fin-003",
+       "typ": "Hlavní nadpis",
+       "t": "Úvěry, leasing aut a finanční poradenství"
+      },
+      {
+       "k": "fin-004",
+       "typ": "Text",
+       "t": "Pomůžeme Vám vybrat financování, které dává smysl, a vyřídíme ho za Vás. Napište, co potřebujete, a navrhneme řešení."
+      },
+      {
+       "k": "fin-005",
+       "typ": "Nadpis",
+       "t": "Co zprostředkováváme"
+      },
+      {
+       "k": "fin-006",
+       "typ": "Podnadpis",
+       "t": "Úvěry"
+      },
+      {
+       "k": "fin-007",
+       "typ": "Text",
+       "t": "Úvěry pro domácnosti i podnikatele, včetně financování koupě nemovitosti."
+      },
+      {
+       "k": "fin-008",
+       "typ": "Podnadpis",
+       "t": "Leasing aut"
+      },
+      {
+       "k": "fin-009",
+       "typ": "Text",
+       "t": "Leasing nového i ojetého auta pro firmy a živnostníky."
+      },
+      {
+       "k": "fin-010",
+       "typ": "Podnadpis",
+       "t": "Finanční poradenství"
+      },
+      {
+       "k": "fin-011",
+       "typ": "Text",
+       "t": "Přehled o tom, co se Vám vyplatí, a pomoc s výběrem."
+      },
+      {
+       "k": "fin-012",
+       "typ": "Nadpis",
+       "t": "Kdo službu poskytuje"
+      },
+      {
+       "k": "fin-013",
+       "typ": "Text",
+       "t": "PaedDr. Jaroslav Halík (IČ 69287821) a společnost SAFETY PLUS s.r.o. (IČ 25023667, sídlo Lípová 664/2, 460 01 Liberec)."
+      },
+      {
+       "k": "fin-014",
+       "typ": "Tlačítko",
+       "t": "Odeslat poptávku"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kontakt",
+   "nazev": "Kontakt",
+   "skupiny": [
+    {
+     "nazev": "Stránka",
+     "pole": [
+      {
+       "k": "kont-001",
+       "typ": "Titulek v Googlu (záložka prohlížeče)",
+       "t": "Kontakt – RK Pohoda, Liberec Dolní Hanychov"
+      },
+      {
+       "k": "kont-002",
+       "typ": "Popis v Googlu",
+       "t": "Kontakt na realitní kancelář Pohoda a finanční služby: Dubice 727/8, 460 08 Liberec – Dolní Hanychov."
+      },
+      {
+       "k": "kont-003",
+       "typ": "Hlavní nadpis",
+       "t": "Kontakt"
+      },
+      {
+       "k": "kont-004",
+       "typ": "Text",
+       "t": "Napište nám nebo se zastavte v kanceláři."
+      },
+      {
+       "k": "kont-005",
+       "typ": "Podnadpis",
+       "t": "Kancelář"
+      },
+      {
+       "k": "kont-006",
+       "typ": "Text",
+       "t": "Dubice 727/8\n460 08 Liberec – Dolní Hanychov"
+      },
+      {
+       "k": "kont-007",
+       "typ": "Podnadpis",
+       "t": "Spojení"
+      },
+      {
+       "k": "kont-008",
+       "typ": "Podnadpis",
+       "t": "Fakturační údaje"
+      },
+      {
+       "k": "kont-009",
+       "typ": "Text",
+       "t": "PaedDr. Jaroslav Halík, IČ 69287821\nSAFETY PLUS s.r.o., IČ 25023667, Lípová 664/2, 460 01 Liberec"
+      },
+      {
+       "k": "kont-010",
+       "typ": "Nadpis",
+       "t": "Napište nám"
+      },
+      {
+       "k": "kont-011",
+       "typ": "Tlačítko",
+       "t": "Odeslat zprávu"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

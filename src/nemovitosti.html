@@ -1,0 +1,26 @@
+{% extends "_base.html" %}
+{% set titulek = TS('nem-001') %}
+{% set popis = TS('nem-002') %}
+{% set cesta = 'nemovitosti/' %}
+{% block obsah %}
+<section class="sekce hlavicka-str"><div class="wrap"><h1>{{ T('nem-003') }}</h1><p class="lead">{{ T('nem-004') }}</p></div></section>
+<section class="sekce" style="padding-top:0">
+  <div class="wrap">
+  {% if data.nemovitosti.polozky %}
+    <ul role="list" class="nabidka">
+    {% for n in data.nemovitosti.polozky %}<li class="inzerat">
+      {% if n.foto %}{{ img(n.foto, n.nazev, sizes='(min-width: 48rem) 22rem, 100vw', cls='inz-foto', slot=false) }}{% endif %}
+      <div class="inz-t"><p class="stitek">{{ n.nabidka }} · {{ n.typ }}{% if n.stav and n.stav != 'Aktivní' %} · {{ n.stav }}{% endif %}</p>
+      <h2>{{ n.nazev }}</h2>
+      <p>{{ n.lokalita }}{% if n.dispozice %} · {{ n.dispozice }}{% endif %}{% if n.plocha %} · {{ n.plocha }}{% endif %}</p>
+      {% if n.cena %}<p class="cena">{{ n.cena }}</p>{% endif %}
+      {% if n.popis %}<p>{{ n.popis }}</p>{% endif %}
+      <p><a class="sip" href="{{ url('kontakt') }}?nemovitost={{ n.nazev|urlencode }}">{{ T('nem-008') }} →</a></p></div>
+    </li>{% endfor %}
+    </ul>
+  {% else %}
+    <div class="prazdno"><h2>{{ T('nem-005') }}</h2><p>{{ T('nem-006') }}</p><p><a class="tlacitko" href="{{ url('prodej-nemovitosti') }}">{{ T('nem-007') }}</a></p></div>
+  {% endif %}
+  </div>
+</section>
+{% endblock %}

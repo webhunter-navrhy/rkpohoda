@@ -1,0 +1,14 @@
+{% extends "_base.html" %}
+{% from "_formular.html" import formular %}
+{% set titulek = TS('fin-001') %}
+{% set popis = TS('fin-002') %}
+{% set cesta = 'financni-sluzby/' %}
+{% block obsah %}
+<section class="sekce hlavicka-str"><div class="wrap"><h1>{{ T('fin-003') }}</h1><p class="lead">{{ T('fin-004') }}</p></div></section>
+<section class="sekce" style="padding-top:0"><div class="wrap dva-sl">
+  <div><h2>{{ T('fin-005') }}</h2>
+    <div class="seznam-sl"><h3>{{ T('fin-006') }}</h3><p>{{ T('fin-007') }}</p><h3>{{ T('fin-008') }}</h3><p>{{ T('fin-009') }}</p><h3>{{ T('fin-010') }}</h3><p>{{ T('fin-011') }}</p></div>
+    <h2 class="mt">{{ T('fin-012') }}</h2><p>{{ T('fin-013') }}</p></div>
+  <div>{{ formular('finance', TS('fin-014')) }}</div>
+</div></section>
+{% endblock %}

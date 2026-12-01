@@ -1,0 +1,16 @@
+{% extends "_base.html" %}
+{% from "_formular.html" import formular %}
+{% set titulek = TS('kont-001') %}
+{% set popis = TS('kont-002') %}
+{% set cesta = 'kontakt/' %}
+{% block obsah %}
+<section class="sekce hlavicka-str"><div class="wrap"><h1>{{ T('kont-003') }}</h1><p class="lead">{{ T('kont-004') }}</p></div></section>
+<section class="sekce" style="padding-top:0"><div class="wrap dva-sl">
+  <div class="kont">
+    <h3>{{ T('kont-005') }}</h3><p>{{ T('kont-006') }}</p>
+    <h3>{{ T('kont-007') }}</h3><p><a href="mailto:{{ site.kontakt.email }}">{{ site.kontakt.email }}</a><br><a href="tel:{{ site.kontakt.telefon|replace(' ', '') }}">{{ site.kontakt.telefon }}</a></p>
+    <h3>{{ T('kont-008') }}</h3><p>{{ T('kont-009') }}</p>
+  </div>
+  <div><h2>{{ T('kont-010') }}</h2>{{ formular('kontakt', TS('kont-011')) }}</div>
+</div></section>
+{% endblock %}

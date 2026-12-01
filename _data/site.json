@@ -1,0 +1,53 @@
+{
+ "slug": "rkpohoda",
+ "nazev": "RK Pohoda",
+ "url": "https://webhunter-navrhy.github.io/rkpohoda/",
+ "base": "/rkpohoda/",
+ "lang": "cs",
+ "popis": "Realitní kancelář a finanční služby v Liberci: prodej nemovitostí, úvěry a leasingy aut. Zlatý člen Realitní komory ČR.",
+ "navrh": true,
+ "domena": "",
+ "og_image": "og-rkpohoda.jpg",
+ "logo": "",
+ "theme_color": "#14283f",
+ "typ": "RealEstateAgent",
+ "ico": "69287821",
+ "kontakt": {
+  "email": "rkpohoda@seznam.cz",
+  "telefon": "+420 777 592 404",
+  "adresa": {
+   "ulice": "Dubice 727/8",
+   "psc": "460 08",
+   "mesto": "Liberec",
+   "zeme": "CZ"
+  }
+ },
+ "oteviraci_doba": [],
+ "sameas": [
+  "https://www.zivefirmy.cz/halik-jaroslav-paeddr--finance-regin_f402205"
+ ],
+ "cenove_rozpeti": "",
+ "formular": {
+  "endpoint": "https://webhunter-admin.webhunter.workers.dev/api/rkpohoda/form",
+  "demo": true,
+  "predmet": "Poptávka z webu"
+ },
+ "nav": [
+  {
+   "text": "Nemovitosti",
+   "href": "nemovitosti"
+  },
+  {
+   "text": "Prodat nemovitost",
+   "href": "prodej-nemovitosti"
+  },
+  {
+   "text": "Finance a leasing",
+   "href": "financni-sluzby"
+  },
+  {
+   "text": "Kontakt",
+   "href": "kontakt"
+  }
+ ]
+}
