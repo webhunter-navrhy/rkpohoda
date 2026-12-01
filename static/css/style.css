@@ -140,10 +140,10 @@ a { color: inherit; }
 .dl-dum{background:var(--navy);color:#fff}
 .dl-auto{background:#f1d9a8;color:#14283f}
 .sip-t{font-weight:700;text-decoration:underline;text-underline-offset:.25em;min-height:44px;display:inline-flex;align-items:center}
-.kroky{list-style:none;padding:0;display:grid;gap:var(--space-3);margin:var(--space-4) 0}
-@media(min-width:48rem){.kroky{grid-template-columns:repeat(3,1fr)}}
-.kroky li{border-top:3px solid var(--jantar);padding-top:var(--space-2)}
-.kroky b{font-family:var(--font-head);font-size:var(--step-3);font-weight:400;color:var(--jantar-text)}
+.postup{list-style:none;padding:0;display:grid;gap:var(--space-3);margin:var(--space-4) 0;counter-reset:p}
+@media(min-width:48rem){.postup{grid-template-columns:repeat(3,1fr)}}
+.postup li{counter-increment:p;border-top:3px solid var(--jantar);padding-top:var(--space-2)}
+.postup li::before{content:counter(p);font-family:var(--font-head);font-size:var(--step-3);color:var(--jantar-text);display:block;line-height:1.1;margin-bottom:.4rem}
 .zav-kontakt{margin-top:var(--space-3);font-size:var(--step-1)}
 .wrap.uzky{max-width:var(--wrap)}.uzky>*{max-width:46rem}
 .zaver .formular{max-width:none}.zaver .formular input,.zaver .formular textarea,.zaver .formular select{background:#fff;color:#1c2733;border-radius:.3rem}
