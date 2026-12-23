@@ -1,4 +1,4 @@
-{# varianta: prodej | finance | kontakt  (typ pro worker: dopyt / kontakt) #}
+{# varianta: prodej | finance | pojisteni | poptavka | zahranici | kontakt  (typ pro worker: dopyt / kontakt) #}
 {% macro formular(v, tlacitko) %}
 <form class="formular" method="post" data-typ="{{ 'kontakt' if v == 'kontakt' else 'dopyt' }}" data-endpoint="{{ site.formular.endpoint }}" data-demo="{{ 1 if site.formular.demo or not site.formular.endpoint else 0 }}" data-v="{{ v }}">
   {% if v == 'prodej' %}
@@ -6,12 +6,23 @@
   <label>Lokalita<input name="lokalita" data-l="Lokalita nemovitosti" placeholder="obec, ulice"></label>
   {% elif v == 'finance' %}
   <label class="cela">Čeho se poptávka týká<select name="co" data-l="Zájem o"><option>Úvěr</option><option>Leasing auta</option><option>Financování koupě nemovitosti</option><option>Finanční poradenství</option><option>Jiné</option></select></label>
+  {% elif v == 'pojisteni' %}
+  <label class="cela">Co chcete pojistit<select name="co" data-l="Druh pojištění"><option>Nemovitost</option><option>Životní a úrazové pojištění</option><option>Auto – povinné ručení</option><option>Auto – havarijní pojištění</option><option>Auto – povinné i havarijní</option><option>Cesta do zahraničí</option><option>Podnikání</option><option>Jiné</option></select></label>
+  {% elif v == 'poptavka' %}
+  <label>Co hledáte<select name="co" data-l="Hledá"><option>Byt</option><option>Dům</option><option>Rekreační chalupa nebo chata</option><option>Pozemek</option><option>Komerční nemovitost</option><option>Jiné</option></select></label>
+  <label>Koupě, nebo pronájem<select name="zamer" data-l="Záměr"><option>Koupě</option><option>Pronájem</option></select></label>
+  <label>Lokalita *<input name="lokalita" data-l="Lokalita" placeholder="např. do 20 km od Mladé Boleslavi" required></label>
+  <label>Rozpočet<input name="rozpocet" data-l="Rozpočet" placeholder="např. do 5 000 000 Kč"></label>
+  {% elif v == 'zahranici' %}
+  <label>Země nebo oblast *<input name="lokalita" data-l="Země nebo oblast" placeholder="např. Egypt, Kostarika" required></label>
+  <label>Co hledáte<select name="co" data-l="Hledá v zahraničí"><option>Apartmán nebo byt</option><option>Dům nebo vila</option><option>Pozemek</option><option>Komerční nemovitost</option><option>Jiné</option></select></label>
+  <label class="cela">Rozpočet<input name="rozpocet" data-l="Rozpočet" placeholder="v korunách nebo eurech"></label>
   {% endif %}
   <label>Jméno a příjmení *<input name="jmeno" data-l="Jméno a příjmení" autocomplete="name" required></label>
   <label>E-mail *<input name="email" data-l="E-mail" type="email" autocomplete="email" required></label>
   <label>Telefon<input name="telefon" data-l="Telefon" type="tel" autocomplete="tel"></label>
-  <label class="cela">Zpráva<textarea name="zprava" data-l="Zpráva" rows="5" placeholder="{{ 'Několik vět o nemovitosti: velikost, stav, představa o ceně…' if v == 'prodej' else ('Kolik potřebujete, na jak dlouho, k čemu…' if v == 'finance' else 'S čím Vám můžeme pomoct?') }}"></textarea></label>
-  <label class="cela souhlas"><input type="checkbox" name="souhlas" required> Souhlasím se zpracováním osobních údajů za účelem vyřízení poptávky. *</label>
+  <label class="cela">Zpráva<textarea name="zprava" data-l="Zpráva" rows="5" placeholder="{{ {'prodej': 'Několik vět o nemovitosti: velikost, stav, představa o ceně…', 'finance': 'Kolik potřebujete, na jak dlouho, k čemu…', 'pojisteni': 'Co chcete pojistit, od kdy, jaké pojištění máte teď…', 'poptavka': 'Velikost, počet pokojů, zahrada, garáž, od kdy…', 'zahranici': 'Velikost, vzdálenost od moře, k bydlení, nebo k pronájmu…'}.get(v, 'S čím Vám můžeme pomoct?') }}"></textarea></label>
+  <label class="cela souhlas"><input type="checkbox" name="souhlas" required> <span>Souhlasím se <a href="{{ url('ochrana-osobnich-udaju') }}" target="_blank">zpracováním osobních údajů</a> za účelem vyřízení poptávky. *</span></label>
   <div class="past" aria-hidden="true"><label>Nevyplňovat <input name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
   <button type="submit" class="tlacitko">{{ tlacitko }}</button>
   <p class="formular-stav" role="status" aria-live="polite"></p>

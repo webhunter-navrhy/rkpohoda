@@ -311,7 +311,7 @@ function vPoptavky() {
 
 
 /* inzerce nemovitostí: _data/nemovitosti.json, stránka /nemovitosti/ + nejnovější na úvodu */
-const NAB = ['Prodej', 'Pronájem'], TYPY = ['Byt', 'Dům', 'Pozemek', 'Komerční prostor', 'Garáž', 'Jiné'], STAVY = ['Aktivní', 'Rezervace', 'Prodáno / pronajato'];
+const NAB = ['Prodej', 'Pronájem'], TYPY = ['Byt', 'Dům', 'Pozemek', 'Komerční prostor', 'Garáž', 'Jiné'], STAVY = ['Aktivní', 'Rezervace', 'Prodáno / pronajato', 'Ukázka'], UMIST = ['Česko', 'Zahraničí'];
 function vyber(obj, key, label, mozn) {
   const sel = h('select', { onchange: (e) => { obj[key] = e.target.value; bar(); } }, mozn.map((m) => h('option', { value: m }, m))); sel.value = obj[key] || mozn[0]; if (!obj[key]) obj[key] = mozn[0];
   return h('label.f', {}, h('span', {}, label), sel);
@@ -327,17 +327,18 @@ function vNemovitosti() {
           h('button.btn.btn-s.smazat', { type: 'button', onclick: () => { if (confirm(`Smazat inzerát „${b.nazev || 'bez názvu'}“?`)) { arr.splice(i, 1); bar(); render(); } } }, 'Smazat'))),
         pole(b, 'nazev', 'Název inzerátu', { ph: 'např. Byt 3+1, Liberec – Rochlice' }),
         h('div.dva', {}, vyber(b, 'nabidka', 'Nabídka', NAB), vyber(b, 'typ', 'Typ nemovitosti', TYPY)),
-        h('div.dva', {}, vyber(b, 'stav', 'Stav inzerátu', STAVY), pole(b, 'lokalita', 'Lokalita', { ph: 'např. Liberec, Doubí' })),
+        h('div.dva', {}, vyber(b, 'umisteni', 'Kde se zobrazí (Česko = Nemovitosti, Zahraničí = Zahraniční nemovitosti)', UMIST), vyber(b, 'stav', 'Stav inzerátu', STAVY)),
+        pole(b, 'lokalita', 'Lokalita', { ph: 'např. Liberec, Doubí nebo Egypt, Hurghada' }),
         h('div.dva', {}, pole(b, 'cena', 'Cena', { ph: 'např. 4 990 000 Kč nebo „Cena v RK“' }), pole(b, 'plocha', 'Plocha', { ph: 'např. 72 m²' })),
         pole(b, 'dispozice', 'Dispozice / stručně o nemovitosti', { ph: 'např. 3+1, cihlový dům, 2. patro' }),
         pole(b, 'popis', 'Popis', { multi: true, rows: 6 }),
         fotka(b, 'foto', 'Hlavní fotka'), fotka(b, 'foto2', 'Další fotka (nepovinná)'), fotka(b, 'foto3', 'Další fotka (nepovinná)'));
     }), ...(arr.length ? [] : [h('p.hint', {}, 'Zatím žádný inzerát. Dokud nějaký nepřidáte, na webu se ukazuje výzva k nabídnutí nemovitosti.')]),
-    h('button.btn.btn-p', { type: 'button', onclick: () => { arr.unshift({ id: uid(), nazev: '', nabidka: 'Prodej', typ: 'Byt', stav: 'Aktivní', lokalita: '', cena: '', plocha: '', dispozice: '', popis: '', foto: '', foto2: '', foto3: '' }); bar(); render(); } }, '＋ Přidat inzerát'));
+    h('button.btn.btn-p', { type: 'button', onclick: () => { arr.unshift({ id: uid(), nazev: '', umisteni: 'Česko', nabidka: 'Prodej', typ: 'Byt', stav: 'Aktivní', lokalita: '', cena: '', plocha: '', dispozice: '', popis: '', foto: '', foto2: '', foto3: '' }); bar(); render(); } }, '＋ Přidat inzerát'));
   };
   render();
   return h('div', {}, h('section.card', {}, h('h2', {}, 'Nemovitosti v nabídce'),
-    h('p.hint', {}, 'Inzeráty se zobrazí na stránce Nemovitosti, nejnovější tři i na úvodní stránce. Nový inzerát se přidává nahoru. Prodané a pronajaté nechte na webu s příslušným štítkem, nebo je smažte. Fotky se zmenší automaticky.'),
+    h('p.hint', {}, 'České inzeráty se zobrazí na stránce Nemovitosti, nejnovější tři i na úvodní stránce. Zahraniční se zobrazí na stránce Zahraniční nemovitosti. Nový inzerát se přidává nahoru. Prodané a pronajaté nechte na webu s příslušným štítkem, nebo je smažte. Fotky se zmenší automaticky.'),
     h('p.hint', {}, h('a', { href: CFG.site + 'nemovitosti/', target: '_blank', rel: 'noopener' }, 'Otevřít stránku Nemovitosti'))),
     h('section.card', {}, h('h2', {}, 'Inzeráty'), box));
 }

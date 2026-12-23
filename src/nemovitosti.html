@@ -6,9 +6,10 @@
 <section class="sekce hlavicka-str"><div class="wrap"><h1>{{ T('nem-003') }}</h1><p class="lead">{{ T('nem-004') }}</p></div></section>
 <section class="sekce" style="padding-top:0">
   <div class="wrap">
-  {% if data.nemovitosti.polozky %}
+  {% set ceske = [] %}{% for n in data.nemovitosti.polozky if n.get('umisteni', 'Česko') != 'Zahraničí' %}{% set _ = ceske.append(n) %}{% endfor %}
+  {% if ceske %}
     <ul role="list" class="nabidka">
-    {% for n in data.nemovitosti.polozky %}<li class="inzerat">
+    {% for n in ceske %}<li class="inzerat">
       {% if n.foto %}{{ img(n.foto, n.nazev, sizes='(min-width: 48rem) 22rem, 100vw', cls='inz-foto', slot=false) }}{% endif %}
       <div class="inz-t"><p class="stitek">{{ n.nabidka }} · {{ n.typ }}{% if n.stav and n.stav != 'Aktivní' %} · {{ n.stav }}{% endif %}</p>
       <h2>{{ n.nazev }}</h2>

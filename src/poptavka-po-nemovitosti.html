@@ -1,0 +1,12 @@
+{% extends "_base.html" %}
+{% from "_formular.html" import formular %}
+{% set titulek = TS('popt-001') %}
+{% set popis = TS('popt-002') %}
+{% set cesta = 'poptavka-po-nemovitosti/' %}
+{% block obsah %}
+<section class="sekce hlavicka-str"><div class="wrap"><h1>{{ T('popt-003') }}</h1><p class="lead">{{ T('popt-004') }}</p></div></section>
+<section class="sekce" style="padding-top:0"><div class="wrap dva-sl">
+  <div><h2>{{ T('popt-005') }}</h2><div class="seznam-sl"><h3>{{ T('popt-006') }}</h3><p>{{ T('popt-007') }}</p><h3>{{ T('popt-008') }}</h3><p>{{ T('popt-009') }}</p><h3>{{ T('popt-010') }}</h3><p>{{ T('popt-011') }}</p></div></div>
+  <div>{{ formular('poptavka', TS('popt-012')) }}</div>
+</div></section>
+{% endblock %}

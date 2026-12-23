@@ -1,1 +1,36 @@
-{"polozky": []}
+{
+ "polozky": [
+  {
+   "id": "ukaz01",
+   "nazev": "Apartmán v Egyptě",
+   "umisteni": "Zahraničí",
+   "nabidka": "Prodej",
+   "typ": "Byt",
+   "stav": "Ukázka",
+   "lokalita": "Egypt",
+   "cena": "",
+   "plocha": "",
+   "dispozice": "",
+   "popis": "Ukázkový inzerát. V administraci ho nahradíte skutečnou nabídkou s fotkami, cenou a popisem.",
+   "foto": "",
+   "foto2": "",
+   "foto3": ""
+  },
+  {
+   "id": "ukaz02",
+   "nazev": "Dům v Kostarice",
+   "umisteni": "Zahraničí",
+   "nabidka": "Prodej",
+   "typ": "Dům",
+   "stav": "Ukázka",
+   "lokalita": "Kostarika",
+   "cena": "",
+   "plocha": "",
+   "dispozice": "",
+   "popis": "Ukázkový inzerát. V administraci ho nahradíte skutečnou nabídkou s fotkami, cenou a popisem.",
+   "foto": "",
+   "foto2": "",
+   "foto3": ""
+  }
+ ]
+}

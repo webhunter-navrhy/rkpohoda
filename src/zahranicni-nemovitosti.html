@@ -1,0 +1,32 @@
+{% extends "_base.html" %}
+{% from "_formular.html" import formular %}
+{% set titulek = TS('zahr-001') %}
+{% set popis = TS('zahr-002') %}
+{% set cesta = 'zahranicni-nemovitosti/' %}
+{% block obsah %}
+<section class="sekce hlavicka-str"><div class="wrap"><h1>{{ T('zahr-003') }}</h1><p class="lead">{{ T('zahr-004') }}</p></div></section>
+<section class="sekce" style="padding-top:0">
+  <div class="wrap">
+  {% set zahr = [] %}{% for n in data.nemovitosti.polozky if n.get('umisteni', 'Česko') == 'Zahraničí' %}{% set _ = zahr.append(n) %}{% endfor %}
+  {% if zahr %}
+    <ul role="list" class="nabidka">
+    {% for n in zahr %}<li class="inzerat">
+      {% if n.foto %}{{ img(n.foto, n.nazev, sizes='(min-width: 48rem) 22rem, 100vw', cls='inz-foto', slot=false) }}{% endif %}
+      <div class="inz-t"><p class="stitek">{{ n.nabidka }} · {{ n.typ }}{% if n.stav and n.stav != 'Aktivní' %} · {{ n.stav }}{% endif %}</p>
+      <h2>{{ n.nazev }}</h2>
+      <p>{{ n.lokalita }}{% if n.dispozice %} · {{ n.dispozice }}{% endif %}{% if n.plocha %} · {{ n.plocha }}{% endif %}</p>
+      {% if n.cena %}<p class="cena">{{ n.cena }}</p>{% endif %}
+      {% if n.popis %}<p>{{ n.popis }}</p>{% endif %}
+      <p><a class="sip" href="{{ url('kontakt') }}?nemovitost={{ n.nazev|urlencode }}">{{ T('nem-008') }} →</a></p></div>
+    </li>{% endfor %}
+    </ul>
+  {% else %}
+    <div class="prazdno"><h2>{{ T('zahr-005') }}</h2><p>{{ T('zahr-006') }}</p></div>
+  {% endif %}
+  </div>
+</section>
+<section class="sekce tmava-krem"><div class="wrap dva-sl">
+  <div><h2>{{ T('zahr-007') }}</h2><p class="lead">{{ T('zahr-008') }}</p></div>
+  <div>{{ formular('zahranici', TS('zahr-009')) }}</div>
+</div></section>
+{% endblock %}

@@ -28,7 +28,7 @@
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="hlavni-menu">Menu</button>
     <a class="hl-tel" href="tel:{{ site.kontakt.telefon|replace(' ', '') }}">Zavolat<span class="hl-cislo">&nbsp;{{ site.kontakt.telefon }}</span></a>
     <nav id="hlavni-menu" aria-label="Hlavní">
-      {% for n in site.nav %}<a href="{{ n.href if n.href.startswith(('#', 'http', 'tel:', 'mailto:')) else url(n.href) }}">{{ T('menu-00' ~ loop.index) }}</a> {% endfor %}
+      {% for n in site.nav %}<a href="{{ n.href if n.href.startswith(('#', 'http', 'tel:', 'mailto:')) else url(n.href) }}">{{ T(n.k) }}</a> {% endfor %}
     </nav>
   </div>
 </header>
@@ -39,7 +39,7 @@
   <div class="wrap pat-grid">
     <div><h2>{{ TS('pat-001') }}</h2><p>{{ T('pat-002') }}</p><p><a href="mailto:{{ site.kontakt.email }}">{{ site.kontakt.email }}</a><br><a href="tel:{{ site.kontakt.telefon|replace(' ', '') }}">{{ site.kontakt.telefon }}</a></p></div>
     <div><h2>{{ TS('pat-003') }}</h2><p>{{ T('pat-004') }}</p><p><a href="{{ site.sameas[0] }}" rel="noopener" target="_blank">Profil na Živé firmy</a></p></div>
-    <div><h2>Údaje</h2><p>PaedDr. Jaroslav Halík, IČ 69287821<br>SAFETY PLUS s.r.o., IČ 25023667</p></div>
+    <div><h2>Údaje</h2><p>PaedDr. Jaroslav Halík, IČ 69287821<br>SAFETY PLUS s.r.o., IČ 25023667</p><p><a href="{{ url('ochrana-osobnich-udaju') }}">{{ T('pat-005') }}</a><br><a href="{{ url('pouceni-spotrebitele') }}">{{ T('pat-006') }}</a></p></div>
   </div>
 </footer>
 <script src="{{ asset('js/main.js') }}" defer></script>

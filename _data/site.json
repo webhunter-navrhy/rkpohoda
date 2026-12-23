@@ -35,19 +35,38 @@
  "nav": [
   {
    "text": "Nemovitosti",
-   "href": "nemovitosti"
+   "href": "nemovitosti",
+   "k": "menu-001"
+  },
+  {
+   "text": "Zahraniční nemovitosti",
+   "href": "zahranicni-nemovitosti",
+   "k": "menu-005"
   },
   {
    "text": "Prodat nemovitost",
-   "href": "prodej-nemovitosti"
+   "href": "prodej-nemovitosti",
+   "k": "menu-002"
+  },
+  {
+   "text": "Poptávka po nemovitosti",
+   "href": "poptavka-po-nemovitosti",
+   "k": "menu-006"
   },
   {
    "text": "Finance a leasing",
-   "href": "financni-sluzby"
+   "href": "financni-sluzby",
+   "k": "menu-003"
+  },
+  {
+   "text": "Pojištění",
+   "href": "pojisteni",
+   "k": "menu-007"
   },
   {
    "text": "Kontakt",
-   "href": "kontakt"
+   "href": "kontakt",
+   "k": "menu-004"
   }
  ]
 }

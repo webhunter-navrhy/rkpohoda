@@ -26,6 +26,21 @@
        "k": "menu-004",
        "typ": "Položka menu",
        "t": "Kontakt"
+      },
+      {
+       "k": "menu-005",
+       "typ": "Položka menu",
+       "t": "Zahraniční nemovitosti"
+      },
+      {
+       "k": "menu-006",
+       "typ": "Položka menu",
+       "t": "Poptávka po nemovitosti"
+      },
+      {
+       "k": "menu-007",
+       "typ": "Položka menu",
+       "t": "Pojištění"
       }
      ]
     },
@@ -51,6 +66,16 @@
        "k": "pat-004",
        "typ": "Drobný text",
        "t": "Zprostředkování úvěrů a leasingů aut, finanční poradenství."
+      },
+      {
+       "k": "pat-005",
+       "typ": "Odkaz",
+       "t": "Ochrana osobních údajů"
+      },
+      {
+       "k": "pat-006",
+       "typ": "Odkaz",
+       "t": "Poučení spotřebitele"
       }
      ]
     }
@@ -127,6 +152,41 @@
        "k": "uvod-014",
        "typ": "Text",
        "t": "Zprostředkování úvěrů a leasingů aut i dalších financí. Zjistíme, co se Vám vyplatí, a vyřízení vezmeme na sebe."
+      }
+     ]
+    },
+    {
+     "nazev": "Další služby",
+     "pole": [
+      {
+       "k": "uvod-015",
+       "typ": "Podnadpis",
+       "t": "Hledáte nemovitost?"
+      },
+      {
+       "k": "uvod-016",
+       "typ": "Text",
+       "t": "Napište nám, co hledáte, kde a za kolik."
+      },
+      {
+       "k": "uvod-017",
+       "typ": "Podnadpis",
+       "t": "Nemovitosti v zahraničí"
+      },
+      {
+       "k": "uvod-018",
+       "typ": "Text",
+       "t": "Nabídka domů a apartmánů mimo Českou republiku."
+      },
+      {
+       "k": "uvod-019",
+       "typ": "Podnadpis",
+       "t": "Pojištění"
+      },
+      {
+       "k": "uvod-01a",
+       "typ": "Text",
+       "t": "Nemovitosti, auta, život a úraz, cesty i podnikání."
       }
      ]
     },
@@ -385,6 +445,296 @@
        "k": "fin-014",
        "typ": "Tlačítko",
        "t": "Odeslat poptávku"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zahranici",
+   "nazev": "Zahraniční nemovitosti",
+   "skupiny": [
+    {
+     "nazev": "Stránka",
+     "pole": [
+      {
+       "k": "zahr-001",
+       "typ": "Titulek v Googlu (záložka prohlížeče)",
+       "t": "Nemovitosti v zahraničí – RK Pohoda, Liberec"
+      },
+      {
+       "k": "zahr-002",
+       "typ": "Popis v Googlu",
+       "t": "Nabídka nemovitostí v zahraničí od realitní kanceláře Pohoda v Liberci. Napište nám, v jaké zemi a za kolik hledáte."
+      },
+      {
+       "k": "zahr-003",
+       "typ": "Hlavní nadpis",
+       "t": "Nemovitosti v zahraničí"
+      },
+      {
+       "k": "zahr-004",
+       "typ": "Text",
+       "t": "Apartmány, domy a pozemky mimo Českou republiku."
+      },
+      {
+       "k": "zahr-005",
+       "typ": "Nadpis",
+       "t": "Nabídku právě připravujeme"
+      },
+      {
+       "k": "zahr-006",
+       "typ": "Text",
+       "t": "Napište nám, v jaké zemi hledáte, a ozveme se Vám."
+      },
+      {
+       "k": "zahr-007",
+       "typ": "Nadpis",
+       "t": "Hledáte nemovitost v zahraničí?"
+      },
+      {
+       "k": "zahr-008",
+       "typ": "Text",
+       "t": "Vyplňte zemi, typ nemovitosti a rozpočet. Ozveme se Vám s možnostmi."
+      },
+      {
+       "k": "zahr-009",
+       "typ": "Tlačítko",
+       "t": "Odeslat poptávku"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "poptavka",
+   "nazev": "Poptávka po nemovitosti",
+   "skupiny": [
+    {
+     "nazev": "Stránka",
+     "pole": [
+      {
+       "k": "popt-001",
+       "typ": "Titulek v Googlu (záložka prohlížeče)",
+       "t": "Hledám nemovitost Liberec a okolí – RK Pohoda"
+      },
+      {
+       "k": "popt-002",
+       "typ": "Popis v Googlu",
+       "t": "Hledáte byt, dům, chalupu nebo komerční prostor? Napište realitní kanceláři Pohoda lokalitu a rozpočet."
+      },
+      {
+       "k": "popt-003",
+       "typ": "Hlavní nadpis",
+       "t": "Jakou nemovitost hledáte?"
+      },
+      {
+       "k": "popt-004",
+       "typ": "Text",
+       "t": "Popište nám svoji představu. Když budeme mít nemovitost, která jí odpovídá, ozveme se Vám."
+      },
+      {
+       "k": "popt-005",
+       "typ": "Nadpis",
+       "t": "Co nám pomůže"
+      },
+      {
+       "k": "popt-006",
+       "typ": "Podnadpis",
+       "t": "Typ nemovitosti"
+      },
+      {
+       "k": "popt-007",
+       "typ": "Text",
+       "t": "Byt, dům, rekreační chalupa, pozemek nebo komerční prostor."
+      },
+      {
+       "k": "popt-008",
+       "typ": "Podnadpis",
+       "t": "Lokalita"
+      },
+      {
+       "k": "popt-009",
+       "typ": "Text",
+       "t": "Obec, část města nebo okruh, třeba Liberec nebo do 20 km od Mladé Boleslavi."
+      },
+      {
+       "k": "popt-010",
+       "typ": "Podnadpis",
+       "t": "Rozpočet"
+      },
+      {
+       "k": "popt-011",
+       "typ": "Text",
+       "t": "Přibližná cena, ve které se chcete pohybovat."
+      },
+      {
+       "k": "popt-012",
+       "typ": "Tlačítko",
+       "t": "Odeslat poptávku"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pojisteni",
+   "nazev": "Pojištění",
+   "skupiny": [
+    {
+     "nazev": "Stránka",
+     "pole": [
+      {
+       "k": "poj-001",
+       "typ": "Titulek v Googlu (záložka prohlížeče)",
+       "t": "Pojištění Liberec: nemovitosti, auta, život – RK Pohoda"
+      },
+      {
+       "k": "poj-002",
+       "typ": "Popis v Googlu",
+       "t": "Pojištění nemovitostí, aut, životní a úrazové, cestovní i pojištění podnikatelů. Liberec, PaedDr. Jaroslav Halík."
+      },
+      {
+       "k": "poj-003",
+       "typ": "Hlavní nadpis",
+       "t": "Pojištění"
+      },
+      {
+       "k": "poj-004",
+       "typ": "Text",
+       "t": "Vyberte, co chcete pojistit, a pošlete nám poptávku. Ozveme se Vám s nabídkou."
+      },
+      {
+       "k": "poj-005",
+       "typ": "Nadpis",
+       "t": "Co Vám pojistíme"
+      },
+      {
+       "k": "poj-006",
+       "typ": "Podnadpis",
+       "t": "Nemovitosti"
+      },
+      {
+       "k": "poj-007",
+       "typ": "Text",
+       "t": "Byt, dům nebo chalupa a jejich vybavení."
+      },
+      {
+       "k": "poj-008",
+       "typ": "Podnadpis",
+       "t": "Životní a úrazové pojištění"
+      },
+      {
+       "k": "poj-009",
+       "typ": "Text",
+       "t": "Pro Vás i Vaši rodinu."
+      },
+      {
+       "k": "poj-010",
+       "typ": "Podnadpis",
+       "t": "Auta"
+      },
+      {
+       "k": "poj-011",
+       "typ": "Text",
+       "t": "Povinné ručení i havarijní pojištění."
+      },
+      {
+       "k": "poj-012",
+       "typ": "Podnadpis",
+       "t": "Cesty do zahraničí"
+      },
+      {
+       "k": "poj-013",
+       "typ": "Text",
+       "t": "Na dovolenou i na pracovní cestu."
+      },
+      {
+       "k": "poj-014",
+       "typ": "Podnadpis",
+       "t": "Podnikatelé"
+      },
+      {
+       "k": "poj-015",
+       "typ": "Text",
+       "t": "Majetek firmy a odpovědnost za škodu."
+      },
+      {
+       "k": "poj-016",
+       "typ": "Podnadpis",
+       "t": "Ostatní pojištění"
+      },
+      {
+       "k": "poj-017",
+       "typ": "Text",
+       "t": "Potřebujete pojistit něco jiného? Napište nám to do zprávy."
+      },
+      {
+       "k": "poj-018",
+       "typ": "Tlačítko",
+       "t": "Odeslat poptávku"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gdpr",
+   "nazev": "Ochrana osobních údajů",
+   "skupiny": [
+    {
+     "nazev": "Stránka",
+     "pole": [
+      {
+       "k": "gdpr-001",
+       "typ": "Titulek v Googlu (záložka prohlížeče)",
+       "t": "Ochrana osobních údajů – RK Pohoda"
+      },
+      {
+       "k": "gdpr-002",
+       "typ": "Popis v Googlu",
+       "t": "Informace o zpracování osobních údajů, RK Pohoda a finanční služby PaedDr. Jaroslava Halíka."
+      },
+      {
+       "k": "gdpr-003",
+       "typ": "Hlavní nadpis",
+       "t": "Ochrana osobních údajů"
+      },
+      {
+       "k": "gdpr-004",
+       "typ": "Text",
+       "t": "Dokument doplníme před spuštěním webu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pouceni",
+   "nazev": "Poučení spotřebitele",
+   "skupiny": [
+    {
+     "nazev": "Stránka",
+     "pole": [
+      {
+       "k": "pouc-001",
+       "typ": "Titulek v Googlu (záložka prohlížeče)",
+       "t": "Poučení spotřebitele – RK Pohoda"
+      },
+      {
+       "k": "pouc-002",
+       "typ": "Popis v Googlu",
+       "t": "Poučení spotřebitele k realitním a finančním službám RK Pohoda."
+      },
+      {
+       "k": "pouc-003",
+       "typ": "Hlavní nadpis",
+       "t": "Poučení spotřebitele"
+      },
+      {
+       "k": "pouc-004",
+       "typ": "Text",
+       "t": "Dokument doplníme před spuštěním webu."
       }
      ]
     }

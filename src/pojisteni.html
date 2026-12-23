@@ -1,0 +1,12 @@
+{% extends "_base.html" %}
+{% from "_formular.html" import formular %}
+{% set titulek = TS('poj-001') %}
+{% set popis = TS('poj-002') %}
+{% set cesta = 'pojisteni/' %}
+{% block obsah %}
+<section class="sekce hlavicka-str"><div class="wrap"><h1>{{ T('poj-003') }}</h1><p class="lead">{{ T('poj-004') }}</p></div></section>
+<section class="sekce" style="padding-top:0"><div class="wrap dva-sl">
+  <div><h2>{{ T('poj-005') }}</h2><div class="seznam-sl"><h3>{{ T('poj-006') }}</h3><p>{{ T('poj-007') }}</p><h3>{{ T('poj-008') }}</h3><p>{{ T('poj-009') }}</p><h3>{{ T('poj-010') }}</h3><p>{{ T('poj-011') }}</p><h3>{{ T('poj-012') }}</h3><p>{{ T('poj-013') }}</p><h3>{{ T('poj-014') }}</h3><p>{{ T('poj-015') }}</p><h3>{{ T('poj-016') }}</h3><p>{{ T('poj-017') }}</p></div></div>
+  <div>{{ formular('pojisteni', TS('poj-018')) }}</div>
+</div></section>
+{% endblock %}
