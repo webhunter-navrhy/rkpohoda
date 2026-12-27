@@ -29,7 +29,7 @@
  "cenove_rozpeti": "",
  "formular": {
   "endpoint": "https://webhunter-admin.webhunter.workers.dev/api/rkpohoda/form",
-  "demo": true,
+  "demo": false,
   "predmet": "Poptávka z webu"
  },
  "nav": [
