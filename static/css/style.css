@@ -183,3 +183,5 @@ ul.dalsi{display:grid;gap:var(--space-3);margin:var(--space-4) 0 0;padding:0;lis
 .dokument ul{padding-left:1.2rem;margin:0 0 1rem}
 .dokument .radky{background:#fff;border:1px solid var(--line);border-radius:.6rem;padding:var(--space-3) var(--space-4)}
 .dokument .radky span{display:block;padding-block:.2rem}
+.logo{white-space:nowrap}
+@media(max-width:26rem){.logo{gap:.4rem;font-size:1.1rem}.znacka{height:3rem}}
