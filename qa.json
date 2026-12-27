@@ -1,5 +1,5 @@
 {
-  "url": "https://webhunter-navrhy.github.io/rkpohoda/",
+  "url": "https://rk-pohoda.cz/",
   "ok": true,
   "chyby": [],
   "varovani": [
@@ -44,8 +44,8 @@
       "jsonld": [
         true
       ],
-      "robots": "noindex, nofollow",
-      "og_image": "https://webhunter-navrhy.github.io/rkpohoda/og.jpg",
+      "robots": null,
+      "og_image": "https://rk-pohoda.cz/og.jpg",
       "bez_v": [],
       "canonical": true,
       "viewport": true
