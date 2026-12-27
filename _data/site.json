@@ -1,72 +1,73 @@
 {
- "slug": "rkpohoda",
- "nazev": "RK Pohoda",
- "url": "https://webhunter-navrhy.github.io/rkpohoda/",
- "base": "/rkpohoda/",
- "lang": "cs",
- "popis": "Realitní kancelář a finanční služby v Liberci: prodej nemovitostí, úvěry a leasingy aut. Zlatý člen Realitní komory ČR.",
- "navrh": true,
- "domena": "",
- "og_image": "og-rkpohoda.jpg",
- "logo": "",
- "theme_color": "#14283f",
- "typ": "RealEstateAgent",
- "ico": "69287821",
- "kontakt": {
-  "email": "rkpohoda@seznam.cz", "email2": "penize.lbc@seznam.cz",
-  "telefon": "+420 777 592 404",
-  "adresa": {
-   "ulice": "Dubice 727/8",
-   "psc": "460 08",
-   "mesto": "Liberec",
-   "zeme": "CZ"
-  }
- },
- "oteviraci_doba": [],
- "sameas": [
-  "https://www.zivefirmy.cz/halik-jaroslav-paeddr--finance-regin_f402205"
- ],
- "cenove_rozpeti": "",
- "formular": {
-  "endpoint": "https://webhunter-admin.webhunter.workers.dev/api/rkpohoda/form",
-  "demo": false,
-  "predmet": "Poptávka z webu"
- },
- "nav": [
-  {
-   "text": "Nemovitosti",
-   "href": "nemovitosti",
-   "k": "menu-001"
+  "slug": "rkpohoda",
+  "nazev": "RK Pohoda",
+  "url": "https://rk-pohoda.cz/",
+  "base": "/",
+  "lang": "cs",
+  "popis": "Realitní kancelář a finanční služby v Liberci: prodej nemovitostí, úvěry a leasingy aut. Zlatý člen Realitní komory ČR.",
+  "navrh": false,
+  "domena": "rk-pohoda.cz",
+  "og_image": "og-rkpohoda.jpg",
+  "logo": "",
+  "theme_color": "#14283f",
+  "typ": "RealEstateAgent",
+  "ico": "69287821",
+  "kontakt": {
+    "email": "rkpohoda@seznam.cz",
+    "email2": "penize.lbc@seznam.cz",
+    "telefon": "+420 777 592 404",
+    "adresa": {
+      "ulice": "Dubice 727/8",
+      "psc": "460 08",
+      "mesto": "Liberec",
+      "zeme": "CZ"
+    }
   },
-  {
-   "text": "Zahraniční nemovitosti",
-   "href": "zahranicni-nemovitosti",
-   "k": "menu-005"
+  "oteviraci_doba": [],
+  "sameas": [
+    "https://www.zivefirmy.cz/halik-jaroslav-paeddr--finance-regin_f402205"
+  ],
+  "cenove_rozpeti": "",
+  "formular": {
+    "endpoint": "https://webhunter-admin.webhunter.workers.dev/api/rkpohoda/form",
+    "demo": false,
+    "predmet": "Poptávka z webu"
   },
-  {
-   "text": "Prodat nemovitost",
-   "href": "prodej-nemovitosti",
-   "k": "menu-002"
-  },
-  {
-   "text": "Poptávka po nemovitosti",
-   "href": "poptavka-po-nemovitosti",
-   "k": "menu-006"
-  },
-  {
-   "text": "Finance a leasing",
-   "href": "financni-sluzby",
-   "k": "menu-003"
-  },
-  {
-   "text": "Pojištění",
-   "href": "pojisteni",
-   "k": "menu-007"
-  },
-  {
-   "text": "Kontakt",
-   "href": "kontakt",
-   "k": "menu-004"
-  }
- ]
+  "nav": [
+    {
+      "text": "Nemovitosti",
+      "href": "nemovitosti",
+      "k": "menu-001"
+    },
+    {
+      "text": "Zahraniční nemovitosti",
+      "href": "zahranicni-nemovitosti",
+      "k": "menu-005"
+    },
+    {
+      "text": "Prodat nemovitost",
+      "href": "prodej-nemovitosti",
+      "k": "menu-002"
+    },
+    {
+      "text": "Poptávka po nemovitosti",
+      "href": "poptavka-po-nemovitosti",
+      "k": "menu-006"
+    },
+    {
+      "text": "Finance a leasing",
+      "href": "financni-sluzby",
+      "k": "menu-003"
+    },
+    {
+      "text": "Pojištění",
+      "href": "pojisteni",
+      "k": "menu-007"
+    },
+    {
+      "text": "Kontakt",
+      "href": "kontakt",
+      "k": "menu-004"
+    }
+  ]
 }
