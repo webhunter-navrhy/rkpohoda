@@ -18,13 +18,14 @@
 <meta name="twitter:card" content="summary_large_image">{% endif %}
 <link rel="stylesheet" href="{{ asset('css/style.css') }}">
 {% block head %}{% endblock %}
+<link rel="icon" type="image/svg+xml" href="{{ asset('img/logo-rkpohoda.svg') }}">
 {% if jsonld %}<script type="application/ld+json">{{ jsonld|safe }}</script>{% endif %}
 </head>
 <body>
 <a class="skip" href="#obsah">Přeskočit na obsah</a>
 <header class="hlavicka">
   <div class="wrap">
-    <a href="{{ url('') }}" class="logo" aria-label="RK Pohoda – úvod"><svg class="znacka" viewBox="0 0 32 32" aria-hidden="true"><path d="M2 28 L11 17 L16 22 L23 8 L30 28 Z" fill="currentColor"/><circle cx="25" cy="7" r="3" fill="var(--jantar)"/></svg><span>RK <b>Pohoda</b></span></a>
+    <a href="{{ url('') }}" class="logo" aria-label="RK Pohoda – úvod"><img class="znacka" src="{{ asset('img/logo-rkpohoda.svg') }}" alt="" width="61" height="56"><span>RK <b>Pohoda</b></span></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="hlavni-menu">Menu</button>
     <a class="hl-tel" href="tel:{{ site.kontakt.telefon|replace(' ', '') }}">Zavolat<span class="hl-cislo">&nbsp;{{ site.kontakt.telefon }}</span></a>
     <nav id="hlavni-menu" aria-label="Hlavní">
@@ -37,7 +38,7 @@
 </main>
 <footer class="paticka">
   <div class="wrap pat-grid">
-    <div><h2>{{ TS('pat-001') }}</h2><p>{{ T('pat-002') }}</p><p><a href="mailto:{{ site.kontakt.email }}">{{ site.kontakt.email }}</a><br><a href="tel:{{ site.kontakt.telefon|replace(' ', '') }}">{{ site.kontakt.telefon }}</a></p></div>
+    <div><h2>{{ TS('pat-001') }}</h2><p>{{ T('pat-002') }}</p><p><a href="mailto:{{ site.kontakt.email }}">{{ site.kontakt.email }}</a><br>{% if site.kontakt.email2 %}<a href="mailto:{{ site.kontakt.email2 }}">{{ site.kontakt.email2 }}</a><br>{% endif %}<a href="tel:{{ site.kontakt.telefon|replace(' ', '') }}">{{ site.kontakt.telefon }}</a></p></div>
     <div><h2>{{ TS('pat-003') }}</h2><p>{{ T('pat-004') }}</p><p><a href="{{ site.sameas[0] }}" rel="noopener" target="_blank">Profil na Živé firmy</a></p></div>
     <div><h2>Údaje</h2><p>PaedDr. Jaroslav Halík, IČ 69287821<br>SAFETY PLUS s.r.o., IČ 25023667</p><p><a href="{{ url('ochrana-osobnich-udaju') }}">{{ T('pat-005') }}</a><br><a href="{{ url('pouceni-spotrebitele') }}">{{ T('pat-006') }}</a></p></div>
   </div>

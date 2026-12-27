@@ -1,0 +1,61 @@
+{
+  "url": "https://webhunter-navrhy.github.io/rkpohoda/",
+  "ok": true,
+  "chyby": [],
+  "varovani": [
+    "Dotykové cíle <40 px na mobilu: 1× (např. input \"\" 13×13)"
+  ],
+  "metriky": {
+    "sirky": {
+      "1440": {
+        "scrollWidth": 1440,
+        "pocet_pretekajicich": 0
+      },
+      "1280": {
+        "scrollWidth": 1280,
+        "pocet_pretekajicich": 0
+      },
+      "1024": {
+        "scrollWidth": 1024,
+        "pocet_pretekajicich": 0
+      },
+      "820": {
+        "scrollWidth": 820,
+        "pocet_pretekajicich": 0
+      },
+      "390": {
+        "scrollWidth": 390,
+        "pocet_pretekajicich": 0
+      },
+      "360": {
+        "scrollWidth": 360,
+        "pocet_pretekajicich": 0
+      }
+    },
+    "preneseno_PC_MB": 0.1,
+    "snimku_PC": 5,
+    "preneseno_mobil_MB": 0.1,
+    "snimku_mobil": 7,
+    "seo": {
+      "title": "RK Pohoda – realitní kancelář a finanční služby, Liberec",
+      "description": "Realitní kancelář a finanční poradenství v Liberci na jednom místě: prodej nemovitostí, úvěry a leas",
+      "lang": "cs",
+      "h1": 1,
+      "jsonld": [
+        true
+      ],
+      "robots": "noindex, nofollow",
+      "og_image": "https://webhunter-navrhy.github.io/rkpohoda/og.jpg",
+      "bez_v": [],
+      "canonical": true,
+      "viewport": true
+    },
+    "maly_dotykovy_cil": 1,
+    "font_nadpis": "Young Serif",
+    "font_text": "Albert Sans",
+    "podstranky": {
+      "stranek": 12,
+      "obrazku": 0
+    }
+  }
+}

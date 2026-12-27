@@ -218,6 +218,34 @@ def main():
         return "\n".join(r.strip() for r in str(_pole(k).get("t", "")).strip().split("\n"))
     def T(k):
         return Markup.escape(_txt(k)).replace("\n", Markup("<br>"))
+    def dokument(k):
+        """Dlouhý dokument z jednoho pole: '## ' nadpis, '- ' odrážka, '| ' řádek bez mezery, jinak odstavec."""
+        esc = lambda x: re.sub(r"(?<![\w])([kvszouaiKVSZOUAI]) ", "\\1\u00a0", html.escape(x, quote=False))
+        dom = (site.get("domena") or "").strip()
+        web = f'<a href="{base}">{esc("www." + dom if dom else "tyto stránky")}</a>'
+        gdpr = f'<a href="{base}ochrana-osobnich-udaju/">{esc("www." + dom + "/ochrana-osobnich-udaju" if dom else "Ochrana osobních údajů")}</a>'
+        def radek(x):
+            x = esc(x).replace("{web}", web).replace("{gdpr}", gdpr)
+            x = re.sub(r"[\w.]+@[\w.]+\.cz", lambda m: f'<a href="mailto:{m[0]}">{m[0]}</a>', x)
+            return re.sub(r"\bwww\.(uoou|coi)\.cz", lambda m: f'<a href="https://{m[0]}" rel="noopener" target="_blank">{m[0]}</a>', x)
+        out, stav = [], ""
+        def konec():
+            if stav == "-": out.append("</ul>")
+            if stav == "|": out.append("</p>")
+        for l in _txt(k).split("\n"):
+            l = l.strip()
+            if not l: continue
+            typ = l[0] if l[:2] in ("- ", "| ") else ""
+            if typ != stav:
+                konec(); stav = typ
+                if typ == "-": out.append("<ul>")
+                if typ == "|": out.append('<p class="radky">')
+            if typ == "-": out.append("<li>" + radek(l[2:]) + "</li>")
+            elif typ == "|": out.append("<span>" + radek(l[2:]) + "</span>")
+            elif l.startswith("## "): out.append("<h2>" + radek(l[3:]) + "</h2>")
+            else: out.append("<p>" + radek(l) + "</p>")
+        konec()
+        return Markup("".join(out))
     def TS(k):
         return " ".join(_txt(k).split())
     def tab(k):
@@ -234,7 +262,7 @@ def main():
         if re.match(r'^(https?:|mailto:|tel:|#)', u):
             return u
         return base + u.lstrip('/')
-    env.globals.update(T=T, TS=TS, tab=tab, zapnuto=lambda i: sk.get(i, True), odkaz=odkaz)
+    env.globals.update(T=T, TS=TS, dokument=dokument, tab=tab, zapnuto=lambda i: sk.get(i, True), odkaz=odkaz)
     stranky = []
     for f in sorted(os.listdir(SRC)):
         if not f.endswith(".html") or f.startswith("_"):
